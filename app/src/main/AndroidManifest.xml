@@ -6,9 +6,9 @@
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/imagen"
-        android:label="MiEquipo"
-        android:roundIcon="@mipmap/imagen"
+        android:icon="@mipmap/marcador"
+        android:label="MiMarcador"
+        android:roundIcon="@mipmap/marcador"
         android:supportsRtl="true"
         android:theme="@style/Theme.Practica1_Asensio_Sanchez_Alex">
         <activity

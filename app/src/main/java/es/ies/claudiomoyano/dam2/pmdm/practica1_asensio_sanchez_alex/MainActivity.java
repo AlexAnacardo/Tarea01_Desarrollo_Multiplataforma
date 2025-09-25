@@ -1,6 +1,9 @@
 package es.ies.claudiomoyano.dam2.pmdm.practica1_asensio_sanchez_alex;
 
 import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -9,6 +12,9 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
+
+
+    int contadorClicks=0;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -20,5 +26,35 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+
+        TextView textoContador=findViewById(R.id.mostrarClicks);
+
+
+        Button boton=findViewById(R.id.button);
+        Button botonReset=findViewById(R.id.buttonReset);
+
+        boton.setOnClickListener(new View.OnClickListener(){
+
+            @Override
+            public void onClick(View v) {
+                contadorClicks++;
+
+                textoContador.setText("Clicks realizados: "+contadorClicks);
+            }
+        });
+
+        botonReset.setOnClickListener(new View.OnClickListener(){
+
+            @Override
+            public void onClick(View v) {
+                contadorClicks=0;
+
+                textoContador.setText("Clicks realizados: 0");
+            }
+        });
+
     }
+
+
 }

@@ -1,4 +1,7 @@
 <resources>
     <string name="app_name">Practica1_Asensio_Sanchez_Alex</string>
     <string name="textoPrincipal">Creado por Alex Asensio Sánchez</string>
+    <string name="textoBoton">Check</string>
+    <string name="textoBotonReset">Resetear contador</string>
+    <string name="clicksIniciales">Clicks realizados: 0</string>
 </resources>
